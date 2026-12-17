@@ -1,0 +1,1 @@
+/usr/bin/cc -g -Wl,--dependency-file=CMakeFiles/sigscan.dir/link.d CMakeFiles/sigscan.dir/src/main.c.o CMakeFiles/sigscan.dir/src/scanner.asm.o -o sigscan
