@@ -1,0 +1,4 @@
+C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/encrypt.dir
+C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/decrypt.dir
+C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/rebuild_cache.dir

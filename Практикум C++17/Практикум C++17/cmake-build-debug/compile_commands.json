@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T1.dir\\T1.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T1.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T1.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T1.dir/T1.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T2.dir\\T2.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T2.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T2.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T2.dir/T2.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T3.dir\\T3.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T3.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T3.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T3.dir/T3.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T4.dir\\T4.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T4.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T4.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T4.dir/T4.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T5.dir\\T5.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T5.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T5.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T5.dir/T5.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T6.dir\\T6.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T6.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T6.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T6.dir/T6.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T7.dir\\T7.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T7.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T7.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T7.dir/T7.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T8.dir\\T8.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T8.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T8.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T8.dir/T8.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T9.dir\\T9.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T9.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T9.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T9.dir/T9.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T10.dir\\T10.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T10.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T10.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T10.dir/T10.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -Wall -Wextra -Wpedantic -o CMakeFiles\\T11.dir\\T11.cpp.obj -c C:\\Users\\m5mms\\Desktop\\PrC++17\\T11.cpp",
+  "file": "C:/Users/m5mms/Desktop/PrC++17/T11.cpp",
+  "output": "C:/Users/m5mms/Desktop/PrC++17/cmake-build-debug/CMakeFiles/T11.dir/T11.cpp.obj"
+}
+]

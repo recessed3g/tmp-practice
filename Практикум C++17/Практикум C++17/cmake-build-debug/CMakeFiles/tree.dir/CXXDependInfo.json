@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17",
+	"dir-top-bld" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17/cmake-build-debug",
+	"dir-top-src" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17/cmake-build-debug/CMakeFiles/tree.dir",
+	"sources" : 
+	{
+		"CMakeFiles/tree.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/m5mms/Desktop/\u0422\u041c\u041f \u0440\u0430\u0431\u043e\u0442\u044b/bin tree practice c++17/\u041f\u0440\u0430\u043a\u0442\u0438\u043a\u0443\u043c C++17/main.cpp"
+		}
+	}
+}

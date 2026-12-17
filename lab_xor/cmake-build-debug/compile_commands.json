@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -o CMakeFiles\\encrypt.dir\\encrypt.cpp.obj -c C:\\Users\\m5mms\\Desktop\\lab_xor_CLion\\encrypt.cpp",
+  "file": "C:/Users/m5mms/Desktop/lab_xor_CLion/encrypt.cpp",
+  "output": "C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/encrypt.dir/encrypt.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -o CMakeFiles\\decrypt.dir\\decrypt.cpp.obj -c C:\\Users\\m5mms\\Desktop\\lab_xor_CLion\\decrypt.cpp",
+  "file": "C:/Users/m5mms/Desktop/lab_xor_CLion/decrypt.cpp",
+  "output": "C:/Users/m5mms/Desktop/lab_xor_CLion/cmake-build-debug/CMakeFiles/decrypt.dir/decrypt.cpp.obj"
+}
+]
