@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/mnt/c/Users/m5mms/Desktop/sigscan asm/cmake-build-debug-wsl",
+  "command": "/usr/bin/cc -DSIG_VARIANT=1  -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/sigscan.dir/src/main.c.o -c \"/mnt/c/Users/m5mms/Desktop/sigscan asm/src/main.c\"",
+  "file": "/mnt/c/Users/m5mms/Desktop/sigscan asm/src/main.c",
+  "output": "CMakeFiles/sigscan.dir/src/main.c.o"
+}
+]
