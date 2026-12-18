@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=c++17 -fdiagnostics-color=always -o CMakeFiles\\task1.dir\\task1\\main.cpp.obj -c C:\\Users\\m5mms\\Desktop\\asm_starter\\task1\\main.cpp",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task1/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task1.dir/task1/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DVARIANT=1 -IC:/Users/m5mms/Desktop/asm_starter/common -g -std=c++17 -fdiagnostics-color=always -o CMakeFiles\\task2.dir\\task2\\main.cpp.obj -c C:\\Users\\m5mms\\Desktop\\asm_starter\\task2\\main.cpp",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task2/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task2.dir/task2/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\Users\\m5mms\\AppData\\Local\\bin\\NASM\\nasm.exe -DVARIANT=1 -IC:/Users/m5mms/Desktop/asm_starter/common -f win64 -o CMakeFiles\\task2.dir\\task2\\task2.asm.obj C:\\Users\\m5mms\\Desktop\\asm_starter\\task2\\task2.asm",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task2/task2.asm",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task2.dir/task2/task2.asm.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DVARIANT=1 -IC:/Users/m5mms/Desktop/asm_starter/common -g -std=c++17 -fdiagnostics-color=always -o CMakeFiles\\task3.dir\\task3\\main.cpp.obj -c C:\\Users\\m5mms\\Desktop\\asm_starter\\task3\\main.cpp",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task3/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task3.dir/task3/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\Users\\m5mms\\AppData\\Local\\bin\\NASM\\nasm.exe -DVARIANT=1 -IC:/Users/m5mms/Desktop/asm_starter/common -f win64 -o CMakeFiles\\task3.dir\\task3\\task3.asm.obj C:\\Users\\m5mms\\Desktop\\asm_starter\\task3\\task3.asm",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task3/task3.asm",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task3.dir/task3/task3.asm.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug",
+  "command": "C:\\Users\\m5mms\\AppData\\Local\\bin\\NASM\\nasm.exe -DVARIANT=1 -IC:/Users/m5mms/Desktop/asm_starter/common -f win64 -o CMakeFiles\\task3.dir\\task3\\task3_var.asm.obj C:\\Users\\m5mms\\Desktop\\asm_starter\\task3\\task3_var.asm",
+  "file": "C:/Users/m5mms/Desktop/asm_starter/task3/task3_var.asm",
+  "output": "C:/Users/m5mms/Desktop/asm_starter/cmake-build-debug/CMakeFiles/task3.dir/task3/task3_var.asm.obj"
+}
+]
