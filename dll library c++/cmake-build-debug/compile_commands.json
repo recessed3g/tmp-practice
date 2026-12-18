@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DMATHLIB_EXPORTS -DMathLib_EXPORTS -g -std=gnu++17 -fdiagnostics-color=always -o Task1\\CMakeFiles\\MathLib.dir\\MathLib.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task1\\MathLib.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task1/MathLib.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task1/CMakeFiles/MathLib.dir/MathLib.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++17 -fdiagnostics-color=always -o Task1\\CMakeFiles\\Task1.dir\\main.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task1\\main.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task1/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task1/CMakeFiles/Task1.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DMATHLIB_EXPORTS -DMathLibTask2_EXPORTS -g -std=gnu++17 -fdiagnostics-color=always -o Task2\\CMakeFiles\\MathLibTask2.dir\\MathLib.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task2\\MathLib.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task2/MathLib.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task2/CMakeFiles/MathLibTask2.dir/MathLib.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++17 -fdiagnostics-color=always -o Task2\\CMakeFiles\\Task2.dir\\main.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task2\\main.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task2/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task2/CMakeFiles/Task2.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DARRAYLIB_EXPORTS -DArrayLib_EXPORTS -g -std=gnu++17 -fdiagnostics-color=always -o Task3\\CMakeFiles\\ArrayLib.dir\\ArrayLib.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task3\\ArrayLib.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task3/ArrayLib.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task3/CMakeFiles/ArrayLib.dir/ArrayLib.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++17 -fdiagnostics-color=always -o Task3\\CMakeFiles\\Task3.dir\\main.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task3\\main.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task3/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task3/CMakeFiles/Task3.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DGEOMETRY_EXPORTS -DGeometry_EXPORTS -g -std=gnu++17 -fdiagnostics-color=always -o Task4\\CMakeFiles\\Geometry.dir\\Geometry.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task4\\Geometry.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task4/Geometry.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task4/CMakeFiles/Geometry.dir/Geometry.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++17 -fdiagnostics-color=always -o Task4\\CMakeFiles\\Task4.dir\\main.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task4\\main.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task4/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task4/CMakeFiles/Task4.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -DSTATISTICS_EXPORTS -DStatistics_EXPORTS -g -std=gnu++17 -fdiagnostics-color=always -o Task5\\CMakeFiles\\Statistics.dir\\Statistics.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task5\\Statistics.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task5/Statistics.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task5/CMakeFiles/Statistics.dir/Statistics.cpp.obj"
+},
+{
+  "directory": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++17 -fdiagnostics-color=always -o Task5\\CMakeFiles\\Task5.dir\\main.cpp.obj -c \"C:\\Users\\m5mms\\Desktop\\ТМП работы\\dll library c++\\Task5\\main.cpp\"",
+  "file": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/Task5/main.cpp",
+  "output": "C:/Users/m5mms/Desktop/ТМП работы/dll library c++/cmake-build-debug/Task5/CMakeFiles/Task5.dir/main.cpp.obj"
+}
+]
