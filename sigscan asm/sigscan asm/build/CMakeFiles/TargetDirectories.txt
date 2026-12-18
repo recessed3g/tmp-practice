@@ -1,3 +1,0 @@
-/mnt/c/Users/m5mms/Desktop/sigscan/build/CMakeFiles/sigscan.dir
-/mnt/c/Users/m5mms/Desktop/sigscan/build/CMakeFiles/edit_cache.dir
-/mnt/c/Users/m5mms/Desktop/sigscan/build/CMakeFiles/rebuild_cache.dir
